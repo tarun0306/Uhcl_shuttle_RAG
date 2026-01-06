@@ -1,0 +1,1 @@
+Gemini is a family of multimodal AI models developed by Google DeepMind. It is designed to be efficient and capable across text, images, and code.
